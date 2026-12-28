@@ -1,0 +1,4 @@
+*.sqlite3 binary
+*.json -text -diff
+*.csv -text -diff
+*.webp binary
