@@ -1,0 +1,209 @@
+{
+  "schema_version": "1.0",
+  "review_status": "machine",
+  "policy": {
+    "chapter": "Original question.chapter is never changed; taxonomy.json recomputes actual per-chapter counts and flags declared counts that no longer match or are empty.",
+    "stage_and_point": "Original stage/point only missing for 4 questions; fill them in optimized.taxonomy with inferred=true and record basis here. Original fields in questions.json stay null.",
+    "detail_point_names": "Mechanical display normalization only: trim whitespace, convert ASCII \":\" to full-width \"：\", collapse repeated \"：\" and \"--\" to \"-\". Names without a \"主题：\" prefix are NOT renamed automatically; they are listed for topic-prefix review.",
+    "duplicate_detail_names": "Different detail_point ids sharing the same normalized name are merged into one canonical detail key in taxonomy.json; source ids are kept in merged_ids.",
+    "detail_point_content_fix": "Only 7732 has a source detail-point mismatch (headrest question tagged as seat-belt detail). Its optimized taxonomy uses a corrected display name; original detail_point stays untouched.",
+    "legal_corrections": "Legal/teaching fixes are draft only (pending-legal-review); they are never applied to optimized.taxonomy.detail_point and must be reviewed by a human subject expert plus a regulation reviewer."
+  },
+  "inferred_point_stage": [
+    {
+      "question_id": 330783,
+      "set": {
+        "stage_id": 12,
+        "point_id": 51
+      },
+      "basis": "Chapter 机动车基础知识; detail point 指示灯：发动机舱; subtitle explains dashboard indicator; Point 51 仪表、指示灯 belongs to group 常见安全装置 (stage 12)."
+    },
+    {
+      "question_id": 330788,
+      "set": {
+        "stage_id": 3,
+        "point_id": 8
+      },
+      "basis": "Chapter 道路交通安全违法行为及处罚; detail point 逃逸犯罪终生不得重新取得驾驶证; every sibling question of that detail point maps to Point 8 刑事处罚, stage 3 扣分处罚题."
+    },
+    {
+      "question_id": 330798,
+      "set": {
+        "stage_id": 3,
+        "point_id": 8
+      },
+      "basis": "Chapter 道路交通安全违法行为及处罚; detail point 交通肇事罪：饮酒吸毒后驾驶; Point 8 刑事处罚 covers 交通肇事罪, stage 3 扣分处罚题."
+    },
+    {
+      "question_id": 330799,
+      "set": {
+        "stage_id": 8,
+        "point_id": 36
+      },
+      "basis": "Detail point 未撤离现场造成堵塞处罚 matches Point 36 事故处置原则 (未造成人身伤亡可撤离现场、不撤离应报警); stage 8 道路交通事故处理. Chapter stays as source (道路交通安全违法行为及处罚)."
+    }
+  ],
+  "detail_point_normalization": {
+    "rules": [
+      {
+        "id": "trim",
+        "description": "去掉首尾空白"
+      },
+      {
+        "id": "colon_fullwidth",
+        "description": "ASCII 冒号 \":\" 统一为全角 \"：\""
+      },
+      {
+        "id": "colon_collapse",
+        "description": "连续全角冒号折叠为一个"
+      },
+      {
+        "id": "dash_collapse",
+        "description": "连续短横线 \"--\" 归一为 \"-\"（如 50%--100% → 50%-100%）"
+      },
+      {
+        "id": "inner_space_trim",
+        "description": "去掉首尾空格（不删除词内空格，源数据中词内无空格）"
+      }
+    ]
+  },
+  "detail_point_overrides": [
+    {
+      "question_id": 7732,
+      "source_detail_point_id": 49592,
+      "source_name": "安全带：起步前系好安全带",
+      "optimized_name": "安全头枕：头枕中心支撑头部",
+      "rationale": "题干与选项D均考安全头枕：调整头枕高度使头枕正对颈椎是错误做法，正确做法是头枕中心支撑头部；起点 knowledge point 为起步前调整。原细分考点误用“安全带”主题，与本题无关。",
+      "evidence": [
+        "question 7732 options/answer D",
+        "point 49 安全头枕 content/red_content",
+        "point 63 起步前调整 red_content",
+        "subtitle is null in source; original review_hint_source=point.content"
+      ],
+      "review_status": "machine",
+      "confidence": 0.95
+    },
+    {
+      "question_id": 33636,
+      "source_detail_point_id": 48684,
+      "source_name": "12分：高速、城快路上上倒车、逆行、掉头、穿越中央分隔带",
+      "optimized_name": "12分：高速、城快路上倒车、逆行、掉头、穿越中央分隔带",
+      "rationale": "源细分考点名“路上上倒车”多写一个“上”字，属明显笔误；只修正显示名称中的重复字，不改题目、答案或考点含义。同一细分考点被 4 题共用（356、33636、33639、33681），在 optimized 中统一使用修正后的名称。",
+      "evidence": [
+        "source detail_point 48684 name contains \"路上上倒车\"",
+        "questions 356, 33636, 33639, 33681 share detail_point id 48684",
+        "no legal meaning change"
+      ],
+      "related_point_ids": [
+        6
+      ],
+      "review_status": "machine",
+      "confidence": 0.98
+    },
+    {
+      "question_id": 203,
+      "source_detail_point_id": 49468,
+      "source_name": "隧道：50米内不得停车",
+      "optimized_name": "桥梁：50米内不得停车",
+      "rationale": "题干为“距离桥梁50米以内的路段不得停车”，答案为正确；源细分考点名把桥梁误写为隧道。该细分考点 id 49468 仅被本题使用，修正显示名称，不改题目、答案或考点归属。",
+      "evidence": [
+        "question 203 stem mentions 桥梁",
+        "source subtitle explains 桥梁/站字 50米/30米 rule",
+        "detail_point id 49468 is used only by question 203"
+      ],
+      "related_point_ids": [
+        14
+      ],
+      "review_status": "machine",
+      "confidence": 0.97
+    }
+  ],
+  "draft_corrections": [
+    {
+      "id": "draft-281-sentencing",
+      "kind": "detail_point_name",
+      "question_id": 281,
+      "field": "detail_point.name",
+      "source_detail_point_id": 49541,
+      "original": "7年以上逃逸或情节恶劣",
+      "proposed": "3年以上7年以下：逃逸或特别恶劣情节",
+      "rationale": "原细分考点名把两档刑罚混在一起：交通肇事后逃逸或者有其他特别恶劣情节的，处3年以上7年以下有期徒刑；7年以上对应“因逃逸致人死亡”。本题问“逃逸或者有其他特别恶劣情节，处7年以上”，答案应为错误（与源答案一致）；建议更名细分考点避免误记。",
+      "proposed_teaching_note": "交通肇事罪三档（草稿，待法务复核）：基本档致人重伤、死亡或重大财产损失——3年以下有期徒刑或者拘役；逃逸或者有其他特别恶劣情节——3年以上7年以下有期徒刑；因逃逸致人死亡——7年以上有期徒刑。",
+      "related_point_ids": [
+        8
+      ],
+      "related_group_categories": [
+        126,
+        127
+      ],
+      "source_question_ids": [
+        281,
+        280,
+        282,
+        274,
+        275,
+        276,
+        277,
+        278
+      ],
+      "review_status": "pending-legal-review",
+      "confidence": 0.6,
+      "validation": {
+        "method": "cross-check against sibling questions and group 126/127; legal text requires human subject expert + regulation review",
+        "passed": false,
+        "answer_unchanged": true,
+        "requires_human_approval": true,
+        "reviewers_required": [
+          "subject-expert",
+          "legal"
+        ]
+      }
+    },
+    {
+      "id": "draft-33721-scoring",
+      "kind": "detail_point_name",
+      "question_id": 33721,
+      "field": "detail_point.name",
+      "source_detail_point_id": 48707,
+      "original": "12分：轻微伤事故后逃逸，不构成犯罪",
+      "proposed": "6分：轻微伤事故后逃逸，不构成犯罪",
+      "rationale": "源细分考点名把“致人轻微伤或者财产损失后逃逸，尚不构成犯罪”的记分写成 12 分，与现行《道路交通安全违法行为记分管理办法》不符：轻微伤/财产损失后逃逸尚不构成犯罪的，一次记 6 分；致人轻伤以上或者死亡后逃逸尚不构成犯罪的，一次记 12 分。本题答案 B（“一次记9分”错误）本身正确，错误的是源细分考点名称中的分值；该题字幕也明确说明轻微伤逃逸记 6 分、轻伤以上记 12 分、逃逸没有 9 分。",
+      "proposed_teaching_note": "逃逸记分两档（草稿，待法务复核）：造成致人轻微伤或者财产损失的交通事故后逃逸，尚不构成犯罪的，一次记 6 分；造成致人轻伤以上或者死亡的交通事故后逃逸，尚不构成犯罪的，一次记 12 分。逃逸情形不存在记 9 分。",
+      "related_point_ids": [
+        6
+      ],
+      "related_group_categories": [],
+      "source_question_ids": [
+        33721
+      ],
+      "review_status": "pending-legal-review",
+      "confidence": 0.7,
+      "validation": {
+        "method": "cross-check against question/subtitle and official scoring rule; requires human subject expert + legal review before publication",
+        "passed": false,
+        "answer_unchanged": true,
+        "requires_human_approval": true,
+        "reviewers_required": [
+          "subject-expert",
+          "legal"
+        ]
+      }
+    }
+  ],
+  "subtitle_notes": [
+    {
+      "id": "subtitle-33676-option-letter",
+      "question_id": 33676,
+      "excerpt": "所以这道题答案咱们直接选择D选项错误。",
+      "issue": "本题为判断题，只有 A 正确 / B 错误 两个选项，源答案为 B（错误）；源字幕把选项说成“D选项”，属于字幕口误。",
+      "suggested_reading": "答案应读作“选择B选项错误（选错误）”。",
+      "review_status": "machine-draft",
+      "confidence": 0.99,
+      "validation": {
+        "method": "source subtitle excerpt checked against question options (A 正确 / B 错误) and source answer B; subtitle itself is left untouched",
+        "passed": true,
+        "subtitle_unchanged": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,806 @@
+[
+  {
+    "category": 1,
+    "title": "12分：伪造、变造号牌",
+    "distinction": "使用伪造机动车号牌一次记12分：问分值选12分，问哪种违法行为记12分选“使用伪造机动车号牌”。",
+    "curated": true
+  },
+  {
+    "category": 2,
+    "title": "12分：伪造、变造行驶证、驾驶证",
+    "distinction": "使用伪造、变造的行驶证、驾驶证一次记12分；题目问分值选12分，判断题围绕“12分”判正误。",
+    "curated": true
+  },
+  {
+    "category": 3,
+    "title": "12分：饮酒后驾驶",
+    "distinction": "饮酒后驾驶机动车一次记12分；不要被“记6分”“错误”等干扰项带偏。",
+    "curated": true
+  },
+  {
+    "category": 4,
+    "title": "12分：轻伤以上事故后逃逸（尚不构成犯罪）",
+    "distinction": "造成致人轻伤以上或死亡事故后逃逸、尚不构成犯罪的，一次记12分；“尚不构成犯罪”仍要记12分。",
+    "curated": true
+  },
+  {
+    "category": 5,
+    "title": "12分：高速/城快倒车、逆行、掉头",
+    "distinction": "在高速公路或城市快速路倒车、逆行、穿越中央分隔带掉头，一次记12分；说“记6分”的判断题错误。",
+    "curated": true
+  },
+  {
+    "category": 6,
+    "title": "12分：代替记分牟取经济利益",
+    "distinction": "代替实际驾驶人接受违法处罚和记分并牟取经济利益，一次记12分。",
+    "curated": true
+  },
+  {
+    "category": 7,
+    "title": "12分：其他载客汽车超员100%以上",
+    "distinction": "校车、公路客运汽车、旅游客运汽车以外的其他载客汽车（#33674 题干写“校车以外”）载人超过核定人数100%以上，一次记12分。",
+    "curated": true
+  },
+  {
+    "category": 8,
+    "title": "9分：城市快速路违法停车",
+    "distinction": "在城市快速路上违法停车，一次记9分；不是6分或12分。",
+    "curated": true
+  },
+  {
+    "category": 9,
+    "title": "9分：中型以上车辆一般道路超速50%以上",
+    "distinction": "校车、中型以上载客载货汽车、危险品运输车在高速/城快以外道路超速50%以上，一次记9分；高速/城快超速50%以上记12分。",
+    "curated": true
+  },
+  {
+    "category": 10,
+    "title": "9分：7座以上载客汽车超员50%-100%",
+    "distinction": "驾驶7座以上载客汽车载人超过核定人数50%以上未达100%，一次记9分；超过20%未达50%记6分。",
+    "curated": true
+  },
+  {
+    "category": 11,
+    "title": "6分：高速/城快违法占用应急车道",
+    "distinction": "在高速公路或城市快速路违法占用应急车道行驶，一次记6分；问分值选6分。",
+    "curated": true
+  },
+  {
+    "category": 12,
+    "title": "6分：违反交通信号灯",
+    "distinction": "驾驶机动车不按交通信号灯指示通行，一次记6分；说“记3分/记12分”的判断题都错。",
+    "curated": true
+  },
+  {
+    "category": 13,
+    "title": "6分：小汽车一般道路超速50%以上",
+    "distinction": "校车、中型以上载客载货汽车、危险品运输车以外的机动车在高速/城快以外道路超速50%以上，一次记6分。",
+    "curated": true
+  },
+  {
+    "category": 15,
+    "title": "3分：不按规定安装号牌",
+    "distinction": "不按规定安装机动车号牌，一次记3分；使用伪造、变造号牌则记12分。",
+    "curated": true
+  },
+  {
+    "category": 16,
+    "title": "3分：高速/城快低于规定最低时速",
+    "distinction": "在高速或城市快速路行驶低于规定最低时速，一次记3分；不是2分。",
+    "curated": true
+  },
+  {
+    "category": 17,
+    "title": "3分：高速/城快不按规定车道行驶",
+    "distinction": "在高速或城市快速路不按规定车道行驶，一次记3分；单选选3分。",
+    "curated": true
+  },
+  {
+    "category": 18,
+    "title": "3分：故障/事故后不按规定使用灯光或设警告标志",
+    "distinction": "道路车辆发生故障、事故停车后，不按规定使用灯光或设置警告标志，一次记3分，不是1分。",
+    "curated": true
+  },
+  {
+    "category": 19,
+    "title": "1分：不按规定使用灯光",
+    "distinction": "驾驶机动车不按规定使用灯光，一次记1分；说“记3分”的判断题错误。",
+    "curated": true
+  },
+  {
+    "category": 20,
+    "title": "1分：普通道路不按规定倒车、掉头",
+    "distinction": "在高速/城快以外道路不按规定倒车、掉头，一次记1分；说“记3分”的判断题错误。",
+    "curated": true
+  },
+  {
+    "category": 21,
+    "title": "1分：未按规定系安全带",
+    "distinction": "在道路上行驶时驾驶人未按规定系安全带，一次记1分；单选题选未系安全带，判断题“记1分”正确。",
+    "curated": true
+  },
+  {
+    "category": 22,
+    "title": "申领材料造假：驾驶证/校车资格均1年内不得再申领",
+    "distinction": "隐瞒情况或提供虚假材料申领驾驶证：1年内不得再次申领，并处500元以下罚款；申请校车驾驶资格弄虚作假的，不予受理/办理，并处500元以下罚款。",
+    "curated": true
+  },
+  {
+    "category": 23,
+    "title": "欺骗取得驾驶证/校车驾驶资格：3年",
+    "distinction": "以欺骗、贿赂等不正当手段取得驾驶证被撤销：3年内不得再次申领，并处2000元以下罚款；以同样手段取得校车驾驶资格的，3年内不得再次申请，并处2000元以下罚款。",
+    "curated": true
+  },
+  {
+    "category": 24,
+    "title": "组织审验教育弄虚作假/无违法所得：2万元以下罚款",
+    "distinction": "组织他人参加审验教育弄虚作假或代替参加、没有违法所得的，处2万元以下罚款；两种情形结论均为正确。",
+    "curated": true
+  },
+  {
+    "category": 25,
+    "title": "组织审验教育弄虚作假/有违法所得：3倍以下、最高2万元",
+    "distinction": "组织他人参加审验教育弄虚作假或代替参加、有违法所得的，处违法所得3倍以下罚款、最高不超过2万元。",
+    "curated": true
+  },
+  {
+    "category": 26,
+    "title": "报废/拼装车上路：收缴、强制报废、吊销驾驶证",
+    "distinction": "驾驶报废或拼装机动车上路：罚款+收缴车辆+吊销驾驶证；单选选“吊销驾驶证”，判断按此判正确。",
+    "curated": true
+  },
+  {
+    "category": 27,
+    "title": "驾驶证丢失、损毁期间不得驾车",
+    "distinction": "驾驶证丢失、损毁期间不得驾驶机动车；判断题围绕该结论判正误。",
+    "curated": true
+  },
+  {
+    "category": 28,
+    "title": "初次申领驾驶证有效期6年",
+    "distinction": "初次申领的驾驶证有效期为6年；判断题按6年结论辨正误。",
+    "curated": true
+  },
+  {
+    "category": 29,
+    "title": "6年→10年→长期：每周期未记满12分逐级换发",
+    "distinction": "6年有效期内每个记分周期均未记满12分，换发10年有效期；10年有效期内均未记满12分，换发长期有效。直接说“6年→长期”是错的。",
+    "curated": true
+  },
+  {
+    "category": 30,
+    "title": "违反道路交通安全法",
+    "distinction": "违反道路交通安全法律法规的行为定性题；单选题选“违法行为”。",
+    "curated": true
+  },
+  {
+    "category": 31,
+    "title": "故意遮挡号牌（违法行为）",
+    "distinction": "故意遮挡、污损号牌属于违法行为（不是轻微违规）；单选题选“违法行为”，判断题说“轻微违规”错误。",
+    "curated": true
+  },
+  {
+    "category": 32,
+    "title": "虚假材料/考试舞弊：都是1年",
+    "distinction": "提供虚假材料申领驾驶证，与考试过程中贿赂、舞弊，均1年内不得再次申领（舞弊还取消已通过科目成绩）；不是3年。",
+    "curated": true
+  },
+  {
+    "category": 33,
+    "title": "欺骗取得驾驶证/机动车登记：3年",
+    "distinction": "以欺骗、贿赂等不正当手段取得驾驶证被撤销或取得机动车登记：均3年内不得再申请；取得驾驶证另处2000元以下罚款。",
+    "curated": true
+  },
+  {
+    "category": 34,
+    "title": "逃逸构成犯罪：终生禁驾",
+    "distinction": "造成重大交通事故后逃逸构成犯罪：吊销驾驶证且终生不得重新取得；单选选终生，说“10年”错误。",
+    "curated": true
+  },
+  {
+    "category": 35,
+    "title": "未携带驾驶证→扣车；驾驶证应随身携带",
+    "distinction": "上路未携带驾驶证，交警可依法扣留车辆；驾驶机动车应当随身携带驾驶证。",
+    "curated": true
+  },
+  {
+    "category": 36,
+    "title": "未携带行驶证→扣车；行驶证应随车携带",
+    "distinction": "上路未携带行驶证，交警可依法扣留车辆；行驶证是上道路行驶应当随车携带的证件。",
+    "curated": true
+  },
+  {
+    "category": 37,
+    "title": "未放置检验合格标志→扣车；检验合格标志应放置车上",
+    "distinction": "上路未放置检验合格标志可依法扣留车辆；检验合格标志属于应当放置在车上的标志。",
+    "curated": true
+  },
+  {
+    "category": 38,
+    "title": "未悬挂号牌→扣车；上路应挂号牌",
+    "distinction": "上道路行驶未悬挂机动车号牌的，交警可依法扣留车辆；机动车上路应当按规定悬挂号牌。",
+    "curated": true
+  },
+  {
+    "category": 39,
+    "title": "扣车：未放置检验合格标志",
+    "distinction": "上道路行驶未放置检验合格标志的，交通警察可依法扣留机动车；同考点两道判断题答案均为“正确”。",
+    "curated": true
+  },
+  {
+    "category": 40,
+    "title": "使用其他车辆号牌/保险、检验标志→扣车",
+    "distinction": "有使用其他车辆号牌、行驶证、保险标志、检验合格标志情形或嫌疑的，均属依法扣留车辆情形。",
+    "curated": true
+  },
+  {
+    "category": 41,
+    "title": "重大事故构成犯罪：追究刑事责任",
+    "distinction": "违法驾驶造成重大交通事故构成犯罪的，依法追究刑事责任；说“不追究”错误。",
+    "curated": true
+  },
+  {
+    "category": 42,
+    "title": "伪造、变造驾驶证处罚",
+    "distinction": "伪造、变造或者使用伪造、变造驾驶证构成犯罪的，依法追究刑事责任；本组判断题答案均为“正确”。",
+    "curated": true
+  },
+  {
+    "category": 43,
+    "title": "限速标志：红高蓝低；图中标志优先",
+    "distinction": "限速标志红圈数字为最高限速、蓝底为最低限速；图中有红圈限速牌时按图示数字判读（如110、90），不直接套用车道法定车速。无标志时高速同向两车道左侧最低100km/h，三车道以上最左最低110km/h，最高均为120km/h；限速标志与车道规定不一致的按标志。",
+    "curated": true
+  },
+  {
+    "category": 44,
+    "title": "无中心线城市道路：最高30km/h",
+    "distinction": "没有道路中心线的城市道路，最高30km/h；说50km/h的判断题错误。",
+    "curated": true
+  },
+  {
+    "category": 45,
+    "title": "无中心线公路：最高40km/h",
+    "distinction": "没有道路中心线的公路，最高40km/h；单选选40，不是70。",
+    "curated": true
+  },
+  {
+    "category": 46,
+    "title": "有中心线城市道路（同方向1条机动车道）：最高50km/h",
+    "distinction": "有道路中心线、同方向仅1条机动车道的城市道路，最高50km/h。",
+    "curated": true
+  },
+  {
+    "category": 47,
+    "title": "有中心线公路（同方向1条机动车道）：最高70km/h",
+    "distinction": "有道路中心线、同方向仅1条机动车道的公路，最高70km/h。",
+    "curated": true
+  },
+  {
+    "category": 48,
+    "title": "特殊路段/天气：最高30km/h",
+    "distinction": "铁路道口、急弯、窄路窄桥、下陡坡、掉头转弯、泥泞冰雪路、进出非机动车道、牵引故障车、一般道路低能见度等，最高车速30km/h；题干写40或50均错。",
+    "curated": true
+  },
+  {
+    "category": 49,
+    "title": "同向3条高速右侧车道：最低60km/h",
+    "distinction": "同向三条车道的高速公路，最右侧车道最低车速60km/h。",
+    "curated": true
+  },
+  {
+    "category": 50,
+    "title": "超车禁止：执行紧急任务的警车/消防车/救护车/工程救险车",
+    "distinction": "执行紧急任务的警车、消防车、救护车、工程救险车不得超越；单选题选对应车辆。",
+    "curated": true
+  },
+  {
+    "category": 52,
+    "title": "前车正在超车时不得超车",
+    "distinction": "前车正在超车、左转、掉头、会车等情形不得超车；本题组考“正在超车”。",
+    "curated": true
+  },
+  {
+    "category": 54,
+    "title": "报废车不可上路",
+    "distinction": "已达报废标准的机动车不得上道路行驶；说可以上路的判断错误。",
+    "curated": true
+  },
+  {
+    "category": 55,
+    "title": "临时上路需临时行驶车号牌",
+    "distinction": "未注册登记的机动车临时上路，应申领临时行驶车号牌。",
+    "curated": true
+  },
+  {
+    "category": 56,
+    "title": "满12分：参加满分学习、考试",
+    "distinction": "一个记分周期内累积记分满12分，应按规定参加满分学习、考试；小型载客汽车学习7天，大中型客货车学习30天。",
+    "curated": true
+  },
+  {
+    "category": 57,
+    "title": "小型载客汽车满分学习：7天",
+    "distinction": "小型载客汽车驾驶人在一个记分周期内累积记分满12分的，学习期限为7天；大中型客货车为30天。",
+    "curated": true
+  },
+  {
+    "category": 58,
+    "title": "饮酒后不得驾车",
+    "distinction": "饮酒后不得驾驶机动车；判断按此判正确，单选选“饮酒后”。",
+    "curated": true
+  },
+  {
+    "category": 59,
+    "title": "前雾灯指示灯",
+    "distinction": "指示灯图标对应前雾灯；判断题按图示含义判正确。",
+    "curated": true
+  },
+  {
+    "category": 63,
+    "title": "远光灯指示灯",
+    "distinction": "远光灯指示灯为蓝色；图示/判断需与近光灯、雾灯图标区分，说“近光时亮”错误。",
+    "curated": true
+  },
+  {
+    "category": 64,
+    "title": "危险报警闪光灯（双闪）",
+    "distinction": "危险报警闪光灯为红色双三角；题目表示双闪闪烁/双闪开启时选对应图或判断正确。",
+    "curated": true
+  },
+  {
+    "category": 65,
+    "title": "机油压力过低/油量不足",
+    "distinction": "机油壶图标表示机油压力过低或机油量不足，不是水温/燃油。",
+    "curated": true
+  },
+  {
+    "category": 66,
+    "title": "制动系统异常",
+    "distinction": "红色制动图标/感叹号亮表示制动系统出现异常，不是ABS故障。",
+    "curated": true
+  },
+  {
+    "category": 67,
+    "title": "ABS故障灯",
+    "distinction": "ABS字样图标亮表示防抱死制动系统故障。",
+    "curated": true
+  },
+  {
+    "category": 68,
+    "title": "驻车制动器处于制动状态",
+    "distinction": "红圈P图标亮表示驻车制动（手刹）处于制动状态。",
+    "curated": true
+  },
+  {
+    "category": 69,
+    "title": "燃油指示灯",
+    "distinction": "加油机图标为燃油指示灯，亮表示燃油不足。",
+    "curated": true
+  },
+  {
+    "category": 70,
+    "title": "水温指示灯",
+    "distinction": "温度计图标亮表示发动机温度过高（冷却液不足/水温高）。",
+    "curated": true
+  },
+  {
+    "category": 71,
+    "title": "安全带指示灯",
+    "distinction": "未系安全带指示灯亮，表示没有系好安全带。",
+    "curated": true
+  },
+  {
+    "category": 72,
+    "title": "充电电路故障",
+    "distinction": "蓄电池图标亮表示充电电路故障。",
+    "curated": true
+  },
+  {
+    "category": 73,
+    "title": "发动机控制系统故障",
+    "distinction": "发动机形状图标亮表示发动机控制系统故障。",
+    "curated": true
+  },
+  {
+    "category": 74,
+    "title": "左转向灯",
+    "distinction": "左箭头闪烁表示左转向指示灯工作。",
+    "curated": true
+  },
+  {
+    "category": 75,
+    "title": "右转向灯",
+    "distinction": "右箭头闪烁表示右转向指示灯工作。",
+    "curated": true
+  },
+  {
+    "category": 76,
+    "title": "两侧车门开启",
+    "distinction": "车辆两侧车门开启指示灯亮，表示车门未关好。",
+    "curated": true
+  },
+  {
+    "category": 78,
+    "title": "行李舱（后备箱）开启",
+    "distinction": "行李舱开启指示灯亮，表示后备箱盖未关好；可与发动机舱灯用“前发后行”区分。",
+    "curated": true
+  },
+  {
+    "category": 79,
+    "title": "发动机舱开启",
+    "distinction": "发动机舱开启指示灯亮，表示发动机舱盖未关好；前部为发动机舱。",
+    "curated": true
+  },
+  {
+    "category": 80,
+    "title": "安全气囊故障",
+    "distinction": "气囊/SRS图标亮表示安全气囊故障，不是处于工作状态。",
+    "curated": true
+  },
+  {
+    "category": 86,
+    "title": "路面标记：路口导向线",
+    "distinction": "路口导向线用于引导左转车辆，选“路口导向线”。",
+    "curated": true
+  },
+  {
+    "category": 87,
+    "title": "虚线超车",
+    "distinction": "虚线一侧可越线超车，实线不得跨越；图示虚线路段选对应超车图。",
+    "curated": true
+  },
+  {
+    "category": 88,
+    "title": "人行横道不得停车",
+    "distinction": "人行横道上不得停车；说可停车或可借人行道停车均错。",
+    "curated": true
+  },
+  {
+    "category": 89,
+    "title": "加油站30米内不得停车",
+    "distinction": "距离加油站30米以内不得停车；在该处停车属于违法。",
+    "curated": true
+  },
+  {
+    "category": 90,
+    "title": "公交车站30米内不得停车",
+    "distinction": "距离公共汽车站30米以内的路段不得停车；判断/单选时先看车辆是否处在30米范围内（#196 在站内停车违法；#13504 图示位置在该范围外则允许）。",
+    "curated": true
+  },
+  {
+    "category": 91,
+    "title": "交叉路口50米内不得停车",
+    "distinction": "交叉路口50米以内的路段不得停车。",
+    "curated": true
+  },
+  {
+    "category": 92,
+    "title": "消防站30米内不得停车",
+    "distinction": "消防站（消防栓/消防队门前）30米以内不得停车，不是50米。",
+    "curated": true
+  },
+  {
+    "category": 93,
+    "title": "网状线内不得停车",
+    "distinction": "黄色网状线区域禁止停车；遇前方堵塞不得进入网状线区域等候，堵车时也不得在网状线内停车。",
+    "curated": true
+  },
+  {
+    "category": 94,
+    "title": "拥堵路段/高速收费口：依次排队",
+    "distinction": "遇前方排队或高速收费口拥堵，依次排队，不得穿插、借道超越。",
+    "curated": true
+  },
+  {
+    "category": 95,
+    "title": "拥堵路口/车道减少：路口外等候、依次交替通行",
+    "distinction": "路口拥堵依次停在路口外；车道减少路段每车道一辆依次交替通行；不得穿插、借道。",
+    "curated": true
+  },
+  {
+    "category": 96,
+    "title": "拥堵路段/路口：减速停车排队，不占路口",
+    "distinction": "前方拥堵或路口阻塞，减速依次排队，不得进入路口内停车等候。",
+    "curated": true
+  },
+  {
+    "category": 97,
+    "title": "ABS紧急制动：用力踏制动踏板",
+    "distinction": "装有ABS的车辆紧急制动时用力踏制动踏板，同时保持转向，不是间歇踩或缓踩。",
+    "curated": true
+  },
+  {
+    "category": 99,
+    "title": "红灯禁止通行、越线不得继续",
+    "distinction": "红灯亮禁止通行；前轮越过停止线不得继续通过。",
+    "curated": true
+  },
+  {
+    "category": 102,
+    "title": "高速故障：人员迅速转移",
+    "distinction": "高速故障停车后，车上人员应迅速转移到安全地带/护栏外，不得留在车内。",
+    "curated": true
+  },
+  {
+    "category": 103,
+    "title": "高速故障：双闪+警告标志作用是提示后车",
+    "distinction": "开启双闪和摆放警告标志是为了警告后续车辆注意避让，不是求助。",
+    "curated": true
+  },
+  {
+    "category": 104,
+    "title": "高速故障：150米外设警告标志",
+    "distinction": "高速故障停车，应在来车方向150米以外设置警告标志；50-100米或不足150米均错。",
+    "curated": true
+  },
+  {
+    "category": 107,
+    "title": "交警手势：右转弯信号",
+    "distinction": "按图示交警手势识别右转弯信号。",
+    "curated": true
+  },
+  {
+    "category": 108,
+    "title": "窄山路会车：不靠山体先行",
+    "distinction": "在没有中心线的狭窄山路会车，不靠山体的一方先行；说“靠山体先行”错误。",
+    "curated": true
+  },
+  {
+    "category": 109,
+    "title": "能见度<50米：车速20、驶离高速",
+    "distinction": "高速能见度小于50米：车速不得超过20km/h，并从最近出口尽快驶离。",
+    "curated": true
+  },
+  {
+    "category": 110,
+    "title": "能见度<100米：车速40、车距50",
+    "distinction": "高速能见度小于100米：车速不得超过40km/h，与前车保持50米以上距离。",
+    "curated": true
+  },
+  {
+    "category": 111,
+    "title": "能见度<200米：车速60、车距100",
+    "distinction": "高速能见度小于200米：车速不得超过60km/h，与前车保持100米以上距离。",
+    "curated": true
+  },
+  {
+    "category": 112,
+    "title": "初次申领车型：普通三轮摩托车等",
+    "distinction": "初次申领驾驶证可申请普通三轮摩托车等；大型客车、重型牵引挂车、轻型牵引挂车、中型客车等不能初次申领（须增驾）。",
+    "curated": true
+  },
+  {
+    "category": 113,
+    "title": "C2准驾车型：小型自动挡汽车/轻型自动挡载货汽车",
+    "distinction": "C2可驾驶小型自动挡汽车及轻型自动挡载货汽车；不可驾驶低速载货汽车（C1可）。",
+    "curated": true
+  },
+  {
+    "category": 114,
+    "title": "C1准驾车型：小型汽车及低速载货汽车",
+    "distinction": "C1可驾驶小型汽车、低速载货汽车等；判断题按对应车型判定。",
+    "curated": true
+  },
+  {
+    "category": 115,
+    "title": "实习期：12个月",
+    "distinction": "初次取得汽车类或摩托车类准驾车型后的实习期为12个月。",
+    "curated": true
+  },
+  {
+    "category": 116,
+    "title": "实习期贴统一式样实习标志",
+    "distinction": "实习期内驾驶机动车应在车身后部粘贴或悬挂统一式样实习标志。",
+    "curated": true
+  },
+  {
+    "category": 117,
+    "title": "C6增驾条件：取得C1/C2驾驶证1年以上",
+    "distinction": "申请增加轻型牵引挂车（C6）准驾车型，需取得小型汽车或小型自动挡汽车驾驶证1年以上。",
+    "curated": true
+  },
+  {
+    "category": 118,
+    "title": "雾天灯光：雾灯+危险报警闪光灯",
+    "distinction": "雾天开启雾灯和危险报警闪光灯，不开远光灯；说开远光的判断错误。",
+    "curated": true
+  },
+  {
+    "category": 119,
+    "title": "漫水桥/漫水路：停车察明水情，低速通过",
+    "distinction": "行经漫水桥或漫水路，应停车察明水情，确认安全后低速通过；“快速通过”错。",
+    "curated": true
+  },
+  {
+    "category": 120,
+    "title": "实习期上高速：3年以上驾龄陪同",
+    "distinction": "实习期内上高速，须由持相应或更高准驾车型驾驶证3年以上的驾驶人陪同。",
+    "curated": true
+  },
+  {
+    "category": 121,
+    "title": "未划分车道：机动车中间、非机动车和行人两侧",
+    "distinction": "没有划分机动车道、非机动车道和人行道的道路，机动车在道路中间通行，非机动车和行人在道路两侧通行。",
+    "curated": true
+  },
+  {
+    "category": 122,
+    "title": "追逐竞驶/醉驾：拘役并处罚金",
+    "distinction": "追逐竞驶情节恶劣或醉酒驾驶机动车，处拘役并处罚金；不是3年以下有期徒刑。",
+    "curated": true
+  },
+  {
+    "category": 123,
+    "title": "号牌灭失/损毁补领：登记地车辆管理所",
+    "distinction": "机动车号牌灭失、丢失或损毁，向登记地车辆管理所申请补领、换领；说居住地/核发地的判断错误。",
+    "curated": true
+  },
+  {
+    "category": 124,
+    "title": "有人受伤不得自行协商",
+    "distinction": "发生事故造成人员受伤，不得自行协商处理，应保护现场、抢救伤员并报警。",
+    "curated": true
+  },
+  {
+    "category": 125,
+    "title": "轻微事故无争议：撤离现场自行协商",
+    "distinction": "未造成人员伤亡、基本事实清楚且无争议的轻微事故，先撤离现场再自行协商。",
+    "curated": true
+  },
+  {
+    "category": 126,
+    "title": "交通肇事罪基本档：3年以下徒刑或拘役",
+    "distinction": "违反交通运输管理法规发生重大事故（致人重伤、死亡或重大财产损失），处3年以下徒刑或拘役；说“3年以上”的判断题错误。",
+    "curated": true
+  },
+  {
+    "category": 127,
+    "title": "因逃逸致人死亡：7年以上",
+    "distinction": "交通肇事因逃逸致人死亡的，处7年以上有期徒刑；说3-7年的判断错误（3-7年是逃逸或特别恶劣情节）。",
+    "curated": true
+  },
+  {
+    "category": 128,
+    "title": "醉驾标准：血液酒精≥80mg/100mL",
+    "distinction": "血液酒精含量≥80mg/100mL属于醉酒驾驶；100mg/100mL当然属于醉驾。",
+    "curated": true
+  },
+  {
+    "category": 129,
+    "title": "醉驾刑罚：拘役并处罚金",
+    "distinction": "醉酒驾驶机动车处拘役并处罚金；说3年以上有期徒刑的错误。",
+    "curated": true
+  },
+  {
+    "category": 130,
+    "title": "车速>100：高速车距≥100米",
+    "distinction": "高速车速超过100km/h时，与同车道前车保持100米以上距离。",
+    "curated": true
+  },
+  {
+    "category": 131,
+    "title": "车速<100：高速车距≥50米",
+    "distinction": "高速车速低于100km/h时，与同车道前车最小距离不得少于50米。",
+    "curated": true
+  },
+  {
+    "category": 132,
+    "title": "高速疲劳：进服务区休息（不得停应急车道）",
+    "distinction": "高速上感觉疲劳应进服务区休息，不得在应急车道停车休息；题干写“最近的服务区”或“下一个服务区”的判断题均判正确。",
+    "curated": true
+  },
+  {
+    "category": 133,
+    "title": "安全头枕：追尾时保护颈部",
+    "distinction": "追尾时安全头枕主要保护颈部（不是头部）；单选题选颈部，判断题说“保护头部”错误。",
+    "curated": true
+  },
+  {
+    "category": 134,
+    "title": "安全带：上路行驶按规定使用",
+    "distinction": "驾驶机动车上道路行驶，驾驶人和乘车人均应按规定使用安全带；判断题按结论判正误。",
+    "curated": true
+  },
+  {
+    "category": 135,
+    "title": "警告标志：双向交通",
+    "distinction": "双向交通警告标志为黄底黑边三角形、内部上下反向箭头；图示选“双向交通”。",
+    "curated": true
+  },
+  {
+    "category": 142,
+    "title": "指示标志：电动自行车车道",
+    "distinction": "蓝底电动自行车图案表示电动自行车车道。",
+    "curated": true
+  },
+  {
+    "category": 152,
+    "title": "警告标志：注意行人",
+    "distinction": "黄底三角形内行人图案表示注意行人。",
+    "curated": true
+  },
+  {
+    "category": 164,
+    "title": "禁令标志：禁止电动自行车进入",
+    "distinction": "红圈内电动自行车图案表示禁止电动自行车进入。",
+    "curated": true
+  },
+  {
+    "category": 180,
+    "title": "禁令标志：减速让行",
+    "distinction": "倒三角形“减速让行”标志要求减速让行，与“停车让行”不同。",
+    "curated": true
+  },
+  {
+    "category": 193,
+    "title": "夜间超车：变换远近光灯提示",
+    "distinction": "夜间超车应变换远、近光灯（并提前开左转向灯）提示前车；判断按此判正确。",
+    "curated": true
+  },
+  {
+    "category": 194,
+    "title": "高速匝道进入加速车道：开左转向灯",
+    "distinction": "从匝道进入加速车道应开启左转向灯，汇入主线时注意观察。",
+    "curated": true
+  },
+  {
+    "category": 195,
+    "title": "夜间通过无信号灯路口：交替使用远近光灯",
+    "distinction": "夜间通过没有信号灯控制的路口，交替使用远、近光灯示意。",
+    "curated": true
+  },
+  {
+    "category": 196,
+    "title": "变道：提前观察、打灯",
+    "distinction": "变道前应提前开启转向灯并观察后方交通，确认安全再变道；相关判断按此辨正误。",
+    "curated": true
+  },
+  {
+    "category": 197,
+    "title": "夜间窄路、窄桥会车：近光灯",
+    "distinction": "夜间在窄路、窄桥会车应使用近光灯；说远光灯的错误。",
+    "curated": true
+  },
+  {
+    "category": 198,
+    "title": "超车后驶回原车道：提前开右转向灯",
+    "distinction": "超车完毕驶回原车道前应提前开启右转向灯，不是“立即”开灯驶回。",
+    "curated": true
+  },
+  {
+    "category": 199,
+    "title": "吸毒/毒驾：注销驾驶证",
+    "distinction": "被查获有吸食、注射毒品后驾驶机动车行为，或正在执行社区戒毒、强制隔离戒毒的，注销驾驶证；说“不会注销”错误。",
+    "curated": true
+  },
+  {
+    "category": 200,
+    "title": "无信号路口/行人横穿：减速慢行",
+    "distinction": "通过没有交通信号控制的路口，或遇行人横穿道路，应减速慢行。",
+    "curated": true
+  },
+  {
+    "category": 201,
+    "title": "雨天/雪天临时停车：危险报警闪光灯",
+    "distinction": "雨天或雪天临时停车，开启危险报警闪光灯。",
+    "curated": true
+  },
+  {
+    "category": 395,
+    "title": "C6对应车型：轻型牵引挂车",
+    "distinction": "C6准驾车型为轻型牵引挂车。",
+    "curated": true
+  },
+  {
+    "category": 396,
+    "title": "行驶证灭失/丢失补领：登记地车辆管理所",
+    "distinction": "机动车行驶证灭失、丢失或损毁，向登记地车辆管理所申请补领、换领；说居住地错误。",
+    "curated": true
+  },
+  {
+    "category": 399,
+    "title": "交警手势：左转弯信号",
+    "distinction": "按图示交警手势识别左转弯信号。",
+    "curated": true
+  }
+]
