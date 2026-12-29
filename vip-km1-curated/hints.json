@@ -1,0 +1,1127 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "dataset": "vip-km1",
+    "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d"
+  },
+  "policy": "Original review_hint/review_hint_source are untouched. hint_curated rewrites are machine-curated proposals for the 31 source review_hint questions and still need spot-checking. Hints reference option text instead of option letters so they stay correct if options are shuffled.",
+  "count": 31,
+  "items": [
+    {
+      "question_id": 33629,
+      "original_review_hint": "C6驾照申请年龄",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "申请轻型牵引挂车（C6）准驾车型的，年龄应在20周岁以上、70周岁以下；问最低年龄选20周岁。",
+      "text": "申请轻型牵引挂车（C6）准驾车型的，年龄应在20周岁以上、70周岁以下；问最低年龄选20周岁。",
+      "basis": "C6驾照申请年龄（20至70周岁）",
+      "source_review_hint": "C6驾照申请年龄",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        33629
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "0eb9300481dd62f47bb442506a72b30040b3026cb35c20e66aed37cb37c9ff00"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "C6驾照申请年龄",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 33858,
+      "original_review_hint": "驾驶证：20周岁初次申领车型",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "年满20周岁可以初次申请大型货车、城市公交车、小型汽车等车型，但不能初次申请大型客车；大型客车须增驾取得。",
+      "text": "年满20周岁可以初次申请大型货车、城市公交车、小型汽车等车型，但不能初次申请大型客车；大型客车须增驾取得。",
+      "basis": "驾驶证：20周岁初次申领车型；大型客车不可初次申领",
+      "source_review_hint": "驾驶证：20周岁初次申领车型",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        33858
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "18d0c21b4ad1afd46ab9299ee01e5eb0ace2dadbbafa95c669de7329165f33fb"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "驾驶证：20周岁初次申领车型",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 82147,
+      "original_review_hint": "饮酒后不得驾车",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "饮酒后不得驾驶机动车，题干表述正确；注意与醉酒驾驶的处罚区分。",
+      "text": "饮酒后不得驾驶机动车，题干表述正确；注意与醉酒驾驶的处罚区分。",
+      "basis": "饮酒后不得驾车",
+      "source_review_hint": "饮酒后不得驾车",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        82147
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "4f5c2c30c137e07ca43ef80c090008449abae54efc26faddc4e994289e57da47"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "饮酒后不得驾车",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 180192,
+      "original_review_hint": "驾驶证：醉酒吊销",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "醉酒驾驶非营运机动车，吊销驾驶证并依法追究刑事责任，5年内不得重新取得驾驶证；题干中的“5年”对应非营运车辆，表述正确。",
+      "text": "醉酒驾驶非营运机动车，吊销驾驶证并依法追究刑事责任，5年内不得重新取得驾驶证；题干中的“5年”对应非营运车辆，表述正确。",
+      "basis": "驾驶证：醉酒吊销；醉五（营运车为10年）",
+      "source_review_hint": "驾驶证：醉酒吊销",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        180192
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "29dec5170e26f67000aed8a928b9bcbc7e77eae4b3867e761eb159f5372da815"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "驾驶证：醉酒吊销",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 180266,
+      "original_review_hint": "报废车上路吊销驾照",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "驾驶已达到报废标准的机动车上道路行驶的，公安机关交通管理部门应当予以收缴、强制报废，并处200元以上2000元以下罚款、吊销驾驶证；题干正确。",
+      "text": "驾驶已达到报废标准的机动车上道路行驶的，公安机关交通管理部门应当予以收缴、强制报废，并处200元以上2000元以下罚款、吊销驾驶证；题干正确。",
+      "basis": "机动车强制报废；报废车上路吊销驾照",
+      "source_review_hint": "报废车上路吊销驾照",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        180266
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "9f8f3f6554680790579880bf1d4493f270fc276aea3b4dd48e8296de97f12210"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "报废车上路吊销驾照",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 210172,
+      "original_review_hint": "指示灯：系统故障",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "仪表盘出现“汽车轮廓+感叹号”的故障灯，表示电动汽车系统故障，选“系统故障”。",
+      "text": "仪表盘出现“汽车轮廓+感叹号”的故障灯，表示电动汽车系统故障，选“系统故障”。",
+      "basis": "新能源汽车基础知识；指示灯：系统故障",
+      "source_review_hint": "指示灯：系统故障",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        210172
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "a2553b230d8603ab4a204261455944f5e53eb606901cb0c4d54b5ff47fe4f8fb"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "指示灯：系统故障",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 211523,
+      "original_review_hint": "电动汽车：正确充电",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "电动汽车应避免过度放电：电量不足时及时充电，不应将电量耗尽再充电；故选“为省电应尽量将电量耗尽再充电”。",
+      "text": "电动汽车应避免过度放电：电量不足时及时充电，不应将电量耗尽再充电；故选“为省电应尽量将电量耗尽再充电”。",
+      "basis": "电动汽车：正确充电；过度放电有害",
+      "source_review_hint": "电动汽车：正确充电",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        211523
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "f230f48ee252eb49e2114cd7715d6fa7ff0337c68c3fa33994a42e40c1de9379"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "电动汽车：正确充电",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 213160,
+      "original_review_hint": "灯光：雾天",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "雾天应开启雾灯和危险报警闪光灯；远光灯会被雾气反射、反而看不清，题干说“开启远光灯”错误。",
+      "text": "雾天应开启雾灯和危险报警闪光灯；远光灯会被雾气反射、反而看不清，题干说“开启远光灯”错误。",
+      "basis": "灯光：雾天；雾天不开远光",
+      "source_review_hint": "灯光：雾天",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        213160
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "a05d9e170ae383cc7a7f870883f628a53e629f013c8664165b13a8e96704ba8a"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "灯光：雾天",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 218611,
+      "original_review_hint": "辅助系统：紧急制动",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "自动紧急制动只是辅助功能，开启后驾驶人仍须保证对制动踏板的控制并随时接管，题干正确。",
+      "text": "自动紧急制动只是辅助功能，开启后驾驶人仍须保证对制动踏板的控制并随时接管，题干正确。",
+      "basis": "辅助系统：紧急制动",
+      "source_review_hint": "辅助系统：紧急制动",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        218611
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "a8a02ce3ae805bc336d2422a1dda1ba019493b7fb54360f2b766e334cd3e7d88"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "辅助系统：紧急制动",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 221288,
+      "original_review_hint": "C2驾照准驾车型",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "C2准驾车型为小型自动挡汽车，并可驾驶轻型自动挡载货汽车；不能驾驶低速载货汽车（C1可）。",
+      "text": "C2准驾车型为小型自动挡汽车，并可驾驶轻型自动挡载货汽车；不能驾驶低速载货汽车（C1可）。",
+      "basis": "C2驾照准驾车型",
+      "source_review_hint": "C2驾照准驾车型",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        221288
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "562cf1fe11b2e722e2843ab122b14f93de215eeda5324433ffeeeb236f86958e"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "C2驾照准驾车型",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 221296,
+      "original_review_hint": "扣车：未投保交强险上路",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "上道路行驶未按规定投保交强险的，依法扣留车辆；未系安全带、低速行驶、连续驾驶超4小时属于记分或处罚情形，不是扣车情形。",
+      "text": "上道路行驶未按规定投保交强险的，依法扣留车辆；未系安全带、低速行驶、连续驾驶超4小时属于记分或处罚情形，不是扣车情形。",
+      "basis": "扣车：未投保交强险上路",
+      "source_review_hint": "扣车：未投保交强险上路",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        221296
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "45a0a62877b6d8d9bb30c2765426393f5e3985be6f50f161737dad097596c196"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "扣车：未投保交强险上路",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 221331,
+      "original_review_hint": "事故受伤者抢救",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "发生交通事故造成人身伤亡的，驾驶人要立即抢救受伤人员并报警；乘车人、过往车辆驾驶人和过往行人也应当予以协助，题干正确。",
+      "text": "发生交通事故造成人身伤亡的，驾驶人要立即抢救受伤人员并报警；乘车人、过往车辆驾驶人和过往行人也应当予以协助，题干正确。",
+      "basis": "事故受伤者抢救",
+      "source_review_hint": "事故受伤者抢救",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        221331
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "08841f74435689fb018e39d1afa6546c4166e5b8b46c7bd306d13c34ebc7ddad"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "事故受伤者抢救",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 221333,
+      "original_review_hint": "轻微事故撤离现场原因",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "未造成人身伤亡、仅造成轻微财产损失且基本事实清楚的，应先撤离现场再协商处理；题干正确。",
+      "text": "未造成人身伤亡、仅造成轻微财产损失且基本事实清楚的，应先撤离现场再协商处理；题干正确。",
+      "basis": "轻微事故撤离现场",
+      "source_review_hint": "轻微事故撤离现场原因",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        221333
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "5d6fdc9fbce59838bc4ee5d7aa69969a5540cacbcc71c2a65f477930ec1874fc"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "轻微事故撤离现场原因",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 221538,
+      "original_review_hint": "驾驶证：换证体检机构",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "办理驾驶证有效期满换证，需要到医疗机构进行体检并提交身体条件证明；题干正确。",
+      "text": "办理驾驶证有效期满换证，需要到医疗机构进行体检并提交身体条件证明；题干正确。",
+      "basis": "驾驶证：换证体检机构",
+      "source_review_hint": "驾驶证：换证体检机构",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        221538
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "ba51da0573ea98cf9ba39221921bd1b0c62dabdf9c290cac8e7364ff2d581a0f"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "驾驶证：换证体检机构",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 221542,
+      "original_review_hint": "扣留：机动车的情形",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "未随车携带行驶证、驾驶证可依法扣留车辆，但“未携带机动车登记证书”不属于扣车情形；本题问“不属于”，应选“未携带机动车登记证书”。",
+      "text": "未随车携带行驶证、驾驶证可依法扣留车辆，但“未携带机动车登记证书”不属于扣车情形；本题问“不属于”，应选“未携带机动车登记证书”。",
+      "basis": "扣留：机动车的情形；扣车：未携带行驶证/驾驶证",
+      "source_review_hint": "扣留：机动车的情形",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        221542
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "377d84ca9c7b0731d099abad430d2440bc91bc091ae5eea0d641f3a87c023f5a"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "扣留：机动车的情形",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 224051,
+      "original_review_hint": "安全装置：车门锁",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "锁头图标是车门锁开关，控制车门锁住与开锁，选“车门锁住、开锁”。",
+      "text": "锁头图标是车门锁开关，控制车门锁住与开锁，选“车门锁住、开锁”。",
+      "basis": "安全装置：车门锁",
+      "source_review_hint": "安全装置：车门锁",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        224051
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "977e9fb51d29ed059656fbfe9a4f79251c15730718fd52e3472026cf86c1739f"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "安全装置：车门锁",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 225503,
+      "original_review_hint": "再次酒驾处罚",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "因饮酒后驾驶机动车被处罚，再次饮酒后驾驶机动车的，处10日以下拘留，并处1000元以上2000元以下罚款，吊销驾驶证；不包括“暂扣驾驶证”，本题选错误说法。",
+      "text": "因饮酒后驾驶机动车被处罚，再次饮酒后驾驶机动车的，处10日以下拘留，并处1000元以上2000元以下罚款，吊销驾驶证；不包括“暂扣驾驶证”，本题选错误说法。",
+      "basis": "再次酒驾处罚：拘留+罚款+吊销",
+      "source_review_hint": "再次酒驾处罚",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        225503
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "09178b3254ad7d9fcb04a930ae5feb32ed1cea70b23458acf9afe6bf1556f0bf"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "再次酒驾处罚",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 225522,
+      "original_review_hint": "指示灯：后风窗玻璃刮水器及洗涤器",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "口诀“前扇后长”：扇形图标是前风窗玻璃刮水器及洗涤器，长方形图标是后风窗玻璃刮水器及洗涤器；图中为长方形图标，应选“后风窗玻璃刮水器及洗涤器”。",
+      "text": "口诀“前扇后长”：扇形图标是前风窗玻璃刮水器及洗涤器，长方形图标是后风窗玻璃刮水器及洗涤器；图中为长方形图标，应选“后风窗玻璃刮水器及洗涤器”。",
+      "basis": "指示灯：后风窗玻璃刮水器及洗涤器",
+      "source_review_hint": "指示灯：后风窗玻璃刮水器及洗涤器",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        225522
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "9cdb01c3487557910a0ce563e32b3c79cabf1b1c1537df30207f094067f21197"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "指示灯：后风窗玻璃刮水器及洗涤器",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 325917,
+      "original_review_hint": "违法行为：遮挡号牌",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "号牌被物品故意遮挡，属于“故意遮挡号牌”违法行为，按图意应选“故意遮挡号牌”。",
+      "text": "号牌被物品故意遮挡，属于“故意遮挡号牌”违法行为，按图意应选“故意遮挡号牌”。",
+      "basis": "违法行为：遮挡号牌",
+      "source_review_hint": "违法行为：遮挡号牌",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        325917
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "0dd06add192f2a4702fad39d2bb6b2a83582bcdcb7cce66a99fe68e93bdf593d"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "违法行为：遮挡号牌",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 326803,
+      "original_review_hint": "路面标记：指示前方道路仅可左右转弯",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "导向箭头同时显示左、右两个方向，表示前方道路可向左或向右转弯，题干正确。",
+      "text": "导向箭头同时显示左、右两个方向，表示前方道路可向左或向右转弯，题干正确。",
+      "basis": "路面标记：指示前方道路仅可左右转弯",
+      "source_review_hint": "路面标记：指示前方道路仅可左右转弯",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        326803
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "401ce9ab1f04561c282be747708e15afc42152f2dd41e20f2ce41c1a667c9ba3"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "路面标记：指示前方道路仅可左右转弯",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 330770,
+      "original_review_hint": "12分：伪造、变造行驶证、驾驶证",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "使用伪造、变造的驾驶证，一次记12分，选12分。",
+      "text": "使用伪造、变造的驾驶证，一次记12分，选12分。",
+      "basis": "12分：伪造、变造行驶证、驾驶证",
+      "source_review_hint": "12分：伪造、变造行驶证、驾驶证",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        330770
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "ac7ace5a0d519446b51c5a748ef2aa86cd700b0fb34f7d2e7726a76299ce56e5"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "12分：伪造、变造行驶证、驾驶证",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 330783,
+      "original_review_hint": "指示灯：发动机舱",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "口诀“前发后行”：车头方向是发动机舱，车尾方向是行李舱（后备箱）；图中红圈内指示灯亮表示发动机舱开启，应选“发动机舱开启”。",
+      "text": "口诀“前发后行”：车头方向是发动机舱，车尾方向是行李舱（后备箱）；图中红圈内指示灯亮表示发动机舱开启，应选“发动机舱开启”。",
+      "basis": "指示灯：发动机舱",
+      "source_review_hint": "指示灯：发动机舱",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        330783
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "b9ca1427ac546074325817b229d2508a8cc092d1e31332283ae42d04af6971fd"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "指示灯：发动机舱",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 330788,
+      "original_review_hint": "逃逸犯罪终生不得重新取得驾驶证",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "造成重大交通事故后逃逸构成犯罪的，终生不得重新取得驾驶证，不是10年内；题干错误。",
+      "text": "造成重大交通事故后逃逸构成犯罪的，终生不得重新取得驾驶证，不是10年内；题干错误。",
+      "basis": "逃逸犯罪终生不得重新取得驾驶证",
+      "source_review_hint": "逃逸犯罪终生不得重新取得驾驶证",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        330788
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "5df66929a7de0152af9b22231531a4ae8045297ac41d13f7021fd41fb1f8cf56"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "逃逸犯罪终生不得重新取得驾驶证",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 330798,
+      "original_review_hint": "交通肇事罪：饮酒吸毒后驾驶",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "交通肇事致一人以上重伤、负事故全部或者主要责任，并具有酒后驾驶等情形之一的，以交通肇事罪定罪处罚；题干正确。",
+      "text": "交通肇事致一人以上重伤、负事故全部或者主要责任，并具有酒后驾驶等情形之一的，以交通肇事罪定罪处罚；题干正确。",
+      "basis": "交通肇事罪：饮酒吸毒后驾驶",
+      "source_review_hint": "交通肇事罪：饮酒吸毒后驾驶",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        330798
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "b1e5f2e9c17a8452a3f8b5232798cc205a1d89d65375e22cfdfc184504541cb8"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "交通肇事罪：饮酒吸毒后驾驶",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 330799,
+      "original_review_hint": "未撤离现场造成堵塞处罚",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "发生事故应当自行撤离现场而未撤离、造成交通堵塞的，对驾驶人处以罚款；题干正确。",
+      "text": "发生事故应当自行撤离现场而未撤离、造成交通堵塞的，对驾驶人处以罚款；题干正确。",
+      "basis": "未撤离现场造成堵塞处罚",
+      "source_review_hint": "未撤离现场造成堵塞处罚",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        330799
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "559455035a27c60292051164047513a7aea8ccae8f340a088aca6f2d32a7d86a"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "未撤离现场造成堵塞处罚",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 336758,
+      "original_review_hint": "报废车上路事故处罚",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "交通肇事致一人以上重伤、负事故全部或者主要责任，并具有酒后驾驶、无证驾驶、明知是报废车仍驾驶等情形之一的，以交通肇事罪定罪处罚；题干说“不构成”错误。",
+      "text": "交通肇事致一人以上重伤、负事故全部或者主要责任，并具有酒后驾驶、无证驾驶、明知是报废车仍驾驶等情形之一的，以交通肇事罪定罪处罚；题干说“不构成”错误。",
+      "basis": "交通肇事罪：饮酒吸毒后驾驶/无证/报废车等情形",
+      "source_review_hint": "报废车上路事故处罚",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        336758
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "e4ac3482ede9911cd2dd69e27688161e0f335439f143c7cb56155899d358c88e"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "报废车上路事故处罚",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 24752,
+      "original_review_hint": "信号灯：指挥不一致按交警指挥",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "遇交通信号灯、交通标志、交通标线与交通警察指挥不一致时，以交通警察指挥为准，应选“按交通警察指挥行驶”。",
+      "text": "遇交通信号灯、交通标志、交通标线与交通警察指挥不一致时，以交通警察指挥为准，应选“按交通警察指挥行驶”。",
+      "basis": "信号灯：指挥不一致按交警指挥",
+      "source_review_hint": "信号灯：指挥不一致按交警指挥",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        24752
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "3e7d472937c5fc96d3c6450fe65e356daf9560387085be3b7bd7b0a7c3fa4ecf"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "信号灯：指挥不一致按交警指挥",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 256,
+      "original_review_hint": "驾驶证：20周岁初次申领车型",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "年满20周岁可以初次申请大型货车（B2）等车型；大型客车、重型牵引挂车等不能初次申领。",
+      "text": "年满20周岁可以初次申请大型货车（B2）等车型；大型客车、重型牵引挂车等不能初次申领。",
+      "basis": "驾驶证：20周岁初次申领车型",
+      "source_review_hint": "驾驶证：20周岁初次申领车型",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        256
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "d8377e7a96a64966c34269d8a9f6b042f317195c74da146c048ffd697e88b239"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "驾驶证：20周岁初次申领车型",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 33578,
+      "original_review_hint": "C6驾照申请年龄",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "轻型牵引挂车（C6）准驾车型年龄条件为20周岁以上、70周岁以下；问上限选70周岁。",
+      "text": "轻型牵引挂车（C6）准驾车型年龄条件为20周岁以上、70周岁以下；问上限选70周岁。",
+      "basis": "C6驾照申请年龄（20至70周岁）",
+      "source_review_hint": "C6驾照申请年龄",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        33578
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "240031b9180eecf42643c16314b9db6171a48579c566230858935aed722a9dea"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "C6驾照申请年龄",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 33868,
+      "original_review_hint": "申请年龄：大中型客货车",
+      "original_review_hint_source": "detail_point.name",
+      "hint_curated": "申请大中型客货车驾驶证，年龄上限为63周岁；应选“63周岁”。",
+      "text": "申请大中型客货车驾驶证，年龄上限为63周岁；应选“63周岁”。",
+      "basis": "申请年龄：大中型客货车（不超过63周岁）",
+      "source_review_hint": "申请年龄：大中型客货车",
+      "source_review_hint_source": "detail_point.name",
+      "source_subtitle_used": true,
+      "source_question_ids": [
+        33868
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "4c465eb5dbc59ea8e27f90afa6fcfd2fae1fa666132bb8d26cf2d29f38d256fe"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "申请年龄：大中型客货车",
+        "source_review_hint_source": "detail_point.name",
+        "source_subtitle_used": true
+      }
+    },
+    {
+      "question_id": 7732,
+      "original_review_hint": "起步前，要将座椅安全头枕的高度调整到头枕中心能支撑头部，系好安全带。",
+      "original_review_hint_source": "point.content",
+      "hint_curated": "起步前应调整座椅、安全带、方向盘等；安全头枕应调整为头枕中心能支撑头部（不是正对颈椎），故“调整安全头枕高度，使头枕正对驾驶人的颈椎”说法错误。",
+      "text": "起步前应调整座椅、安全带、方向盘等；安全头枕应调整为头枕中心能支撑头部（不是正对颈椎），故“调整安全头枕高度，使头枕正对驾驶人的颈椎”说法错误。",
+      "basis": "起步前调整；安全头枕：头枕中心支撑头部",
+      "source_review_hint": "起步前，要将座椅安全头枕的高度调整到头枕中心能支撑头部，系好安全带。",
+      "source_review_hint_source": "point.content",
+      "source_subtitle_used": false,
+      "source_question_ids": [
+        7732
+      ],
+      "provenance": {
+        "source_dataset": "vip-km1",
+        "source_sha256": "c4906f7dc0d1747e0616e29c1d93f2c7f3f865e7c7292e5f1be1f9d9560ccc0d",
+        "source_fields": [
+          "review_hint",
+          "review_hint_source",
+          "detail_point.name",
+          "point.red_content",
+          "subtitle",
+          "answer_text"
+        ],
+        "source_subtitle_sha256": "a50b4d1990bca7ec121042ce9beaf9fb1bbf19231cae2bd42f1c44c0c2cb92af"
+      },
+      "review_status": "machine-curated",
+      "confidence": 0.9,
+      "validation": {
+        "method": "curated hint authored from source answer/detail_point/point.red_content/subtitle and checked for consistency",
+        "passed": true,
+        "source_review_hint": "起步前，要将座椅安全头枕的高度调整到头枕中心能支撑头部，系好安全带。",
+        "source_review_hint_source": "point.content",
+        "source_subtitle_used": false
+      }
+    }
+  ]
+}

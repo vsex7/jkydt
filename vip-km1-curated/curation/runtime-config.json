@@ -1,0 +1,42 @@
+{
+  "policy": "slim runtime bundle: user-facing files only; development provenance stays in the main curated outputs",
+  "rules_exclude_tiers": [
+    "C"
+  ],
+  "first_pass_error_rate_threshold": 0.2,
+  "first_pass_batch_size": 60,
+  "tables": [
+    {
+      "id": "visibility",
+      "title": "高速低能见度：261 / 145 / 52离",
+      "note": "仅适用于高速公路遇雾、雨、雪、沙尘、冰雹等低能见度气象条件。",
+      "columns": [
+        "能见度低于",
+        "最高车速",
+        "车距/动作"
+      ],
+      "rows": [
+        [
+          "200米",
+          "60 km/h",
+          "保持100米以上"
+        ],
+        [
+          "100米",
+          "40 km/h",
+          "保持50米以上"
+        ],
+        [
+          "50米",
+          "20 km/h",
+          "从最近出口尽快驶离"
+        ]
+      ],
+      "rule_ids": [
+        "vis-261",
+        "vis-145",
+        "vis-52"
+      ]
+    }
+  ]
+}
